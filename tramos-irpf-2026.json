@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "titulo": "Tramos estatales IRPF 2026 y referencias de calculo fiscal en Espana",
+    "anio": 2026,
+    "unidad": "EUR",
+    "fuenteOrientativa": "Normativa estatal del IRPF (AEAT/BOE); datos educativos orientativos, verificar siempre la norma vigente",
+    "aviso": "No sustituye a la normativa oficial ni al asesoramiento fiscal profesional."
+  },
+  "tramosEstatales": [
+    {
+      "desde": 0,
+      "hasta": 12450,
+      "tipoPct": 9.5
+    },
+    {
+      "desde": 12450,
+      "hasta": 20200,
+      "tipoPct": 12
+    },
+    {
+      "desde": 20200,
+      "hasta": 35200,
+      "tipoPct": 15
+    },
+    {
+      "desde": 35200,
+      "hasta": 60000,
+      "tipoPct": 18.5
+    },
+    {
+      "desde": 60000,
+      "hasta": 300000,
+      "tipoPct": 22.5
+    },
+    {
+      "desde": 300000,
+      "hasta": null,
+      "tipoPct": 25
+    }
+  ],
+  "mei2026": {
+    "tipoTotalPct": 0.9,
+    "empresaPct": 0.75,
+    "trabajadorPct": 0.15,
+    "nota": "Mecanismo de Equidad Intergeneracional: cotizacion adicional sobre la base de cotizacion vigente en 2026, repartida entre empresa y persona trabajadora."
+  },
+  "smi2026": {
+    "anualEUR": 17094,
+    "mensual14PagasEUR": 1221,
+    "mensual12PagasEUR": 1424.5,
+    "nota": "Salario minimo interprofesional 2026 fijado en 17.094 EUR anuales."
+  },
+  "referenciasOrientativas": {
+    "deduccionAlquilerMadrid": {
+      "ambito": "Comunidad de Madrid",
+      "concepto": "Deduccion autononomica por alquiler de vivienda habitual para personas arrendatarias que cumplen requisitos de edad y de nivel de rendimientos fijados por la normativa madrileña vigente.",
+      "porcentajeOrientativoPct": 30,
+      "baseMaximaOrientativaEUR": 4150,
+      "nota": "Referencia orientativa: consultar la normativa autononomica y la campana de la renta del ejercicio en la Agencia Tributaria."
+    },
+    "deduccionDespoblacionCastillaLaMancha": {
+      "ambito": "Castilla-La Mancha",
+      "concepto": "Deduccion autononomica para personas residentes en municipios en riesgo de despoblacion, vinculada a los rendimientos del trabajo y de actividades economicas obtenidos en esos municipios.",
+      "porcentajeOrientativoPct": 15,
+      "nota": "Referencia orientativa: el listado de municipios y los limites aplicables dependen de la normativa autononomica vigente; contrastar en la Agencia Tributaria."
+    }
+  },
+  "ejemploCalculo": {
+    "baseLiquidableEUR": 30000,
+    "cuotaEstatalEUR": 3582.75,
+    "detalle": "12450 x 9,5% = 1182,75; 7750 x 12% = 930,00; 9800 x 15% = 1470,00; total 3582,75 EUR (sin cuota autononomica ni deducciones)."
+  }
+}
