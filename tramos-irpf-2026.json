@@ -35,7 +35,7 @@
     {
       "desde": 300000,
       "hasta": null,
-      "tipoPct": 25
+      "tipoPct": 24.5
     }
   ],
   "mei2026": {
@@ -55,8 +55,9 @@
       "ambito": "Comunidad de Madrid",
       "concepto": "Deduccion autononomica por alquiler de vivienda habitual para personas arrendatarias que cumplen requisitos de edad y de nivel de rendimientos fijados por la normativa madrileña vigente.",
       "porcentajeOrientativoPct": 30,
-      "baseMaximaOrientativaEUR": 4150,
-      "nota": "Referencia orientativa: consultar la normativa autononomica y la campana de la renta del ejercicio en la Agencia Tributaria."
+      "baseEquivalenteEUR": 4124,
+      "deduccionMaximaEUR": 1237.2,
+      "nota": "Maximo oficial 1237,20 EUR (30 % sobre base equivalente de 4124 EUR). Referencia orientativa: consultar la normativa autononomica vigente."
     },
     "deduccionDespoblacionCastillaLaMancha": {
       "ambito": "Castilla-La Mancha",
@@ -65,6 +66,28 @@
       "nota": "Referencia orientativa: el listado de municipios y los limites aplicables dependen de la normativa autononomica vigente; contrastar en la Agencia Tributaria."
     }
   },
+  "fuentes": [
+    {
+      "titulo": "Real Decreto 126/2026 (SMI 2026)",
+      "referencia": "BOE-A-2026-3815",
+      "descripcion": "Fuente oficial del salario minimo interprofesional 2026 (17.094 EUR anuales)."
+    },
+    {
+      "titulo": "Orden PJC/297/2026",
+      "referencia": "Orden PJC/297/2026",
+      "descripcion": "Referencia normativa oficial citada en este dataset."
+    },
+    {
+      "titulo": "Real Decreto-ley 3/2026",
+      "referencia": "RDL 3/2026",
+      "descripcion": "Referencia normativa oficial citada en este dataset."
+    },
+    {
+      "titulo": "Agencia Tributaria (AEAT) - IRPF",
+      "referencia": "AEAT",
+      "descripcion": "Informacion oficial y manuales de la declaracion del IRPF."
+    }
+  ],
   "ejemploCalculo": {
     "baseLiquidableEUR": 30000,
     "cuotaEstatalEUR": 3582.75,
