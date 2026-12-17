@@ -1,0 +1,12 @@
+{
+  "name": "tablas-irpf-2026-espana",
+  "version": "1.0.0",
+  "description": "Tablas abiertas de tramos IRPF 2026, MEI y referencias de calculo fiscal en Espana (JSON + documentacion).",
+  "type": "module",
+  "main": "ejemplo-tramos.mjs",
+  "scripts": {
+    "start": "node ejemplo-tramos.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://fiscaltutor.com/"
+}
